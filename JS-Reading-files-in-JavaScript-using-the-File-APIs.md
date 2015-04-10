@@ -1,4 +1,4 @@
-# how to do? [ref](http://www.html5rocks.com/en/tutorials/file/dndfiles/)
+# [how to do?](http://www.html5rocks.com/en/tutorials/file/dndfiles/)
 
 - FileReader.readAsBinaryString(Blob|File)
 
@@ -10,4 +10,4 @@
 
 # html5 file api [tutorial](https://scotch.io/tutorials/use-the-html5-file-api-to-work-with-files-locally-in-the-browser)
 
-# library : filer.js [ref](https://github.com/ebidel/filer.js/)
+# library : [filer.js](https://github.com/ebidel/filer.js/)
