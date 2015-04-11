@@ -8,6 +8,6 @@
 
 - FileReader.readAsArrayBuffer(Blob|File)
 
-# html5 file api [tutorial](https://scotch.io/tutorials/use-the-html5-file-api-to-work-with-files-locally-in-the-browser)
-
+# html5 file api [tutorial1](http://blog.teamtreehouse.com/reading-files-using-the-html5-filereader-api)
+ [tutorial2](https://scotch.io/tutorials/use-the-html5-file-api-to-work-with-files-locally-in-the-browser) 
 # library : [filer.js](https://github.com/ebidel/filer.js/)
