@@ -6,9 +6,7 @@
 
 ## FileSaver.js
 
-[post](http://updates.html5rocks.com/2011/08/Saving-generated-files-
-
-on-the-client-side)
+[post](http://updates.html5rocks.com/2011/08/Saving-generated-files-on-the-client-side)
 
 [github](https://github.com/eligrey/FileSaver.js)
 
@@ -18,8 +16,6 @@ on-the-client-side)
 
 ## ngStorage
 
-[post](https://blog.nraboy.com/2014/12/use-ngstorage-angularjs-local-
-
-storage-needs/)
+[post](https://blog.nraboy.com/2014/12/use-ngstorage-angularjs-local-storage-needs/)
 
 [github](https://github.com/gsklee/ngStorage)
