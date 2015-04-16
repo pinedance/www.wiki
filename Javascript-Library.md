@@ -1,3 +1,9 @@
+# DOM control
+
+* [jQuery](https://jquery.com/)
+* [JQuery-File-Upload](https://blueimp.github.io/jQuery-File-Upload/)
+* [Chosen](http://harvesthq.github.io/chosen/)
+
 # Extend
 
 * [Lazy.js](http://danieltao.com/lazy.js/)
@@ -12,7 +18,7 @@
 
 ## Chart and Plot
 
-* [D3.js]()
+* [D3.js](http://d3js.org/)
 * [fusioncharts.js](http://www.fusioncharts.com/)
 * [Epoch](http://fastly.github.io/epoch/)
 * [vis.js](http://visjs.org/)
@@ -21,6 +27,7 @@
 ## create CSS3 powered animations
 
 [Bounce.js](http://bouncejs.com/)
+[three.js](http://threejs.org/)
 
 ## web design
 
