@@ -14,7 +14,7 @@
 
 * [Underscore.string](http://epeli.github.io/underscore.string/#home)
 
-# image
+# visualization
 
 ## Chart and Plot
 
@@ -35,3 +35,7 @@
 [progress.js](http://usablica.github.io/progress.js/)
 [Switchery](http://abpetkov.github.io/switchery/)
 [Echo.js](http://toddmotto.com/echo-js-simple-javascript-image-lazy-loading/)
+
+## presentation
+
+[impress.js](http://bartaz.github.io/impress.js/#/bored)
