@@ -1,8 +1,29 @@
 # Extend
 
+* [Lazy.js](http://danieltao.com/lazy.js/)
 * [Underscore.js](http://underscorejs.org/)
+* [fn.js](http://eliperelman.com/fn.js/)
 
-# String
+## String extend
 
 * [Underscore.string](http://epeli.github.io/underscore.string/#home)
 
+# image
+
+## Chart and Plot
+
+* [D3.js]()
+* [fusioncharts.js](http://www.fusioncharts.com/)
+* [Epoch](http://fastly.github.io/epoch/)
+* [vis.js](http://visjs.org/)
+* [Forio Contour](http://forio.com/contour/)
+
+## create CSS3 powered animations
+
+[Bounce.js](http://bouncejs.com/)
+
+## web design
+
+[bootstrap]()
+[progress.js](http://usablica.github.io/progress.js/)
+[Switchery](http://abpetkov.github.io/switchery/)
