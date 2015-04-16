@@ -1,10 +1,10 @@
-# DOM control
+# ◇ DOM control
 
 * [jQuery](https://jquery.com/)
 * [JQuery-File-Upload](https://blueimp.github.io/jQuery-File-Upload/)
 * [Chosen](http://harvesthq.github.io/chosen/)
 
-# Extend
+# ◇ Extend
 
 * [Lazy.js](http://danieltao.com/lazy.js/)
 * [Underscore.js](http://underscorejs.org/)
@@ -14,7 +14,7 @@
 
 * [Underscore.string](http://epeli.github.io/underscore.string/#home)
 
-# visualization
+# ◇ visualization
 
 ## Chart and Plot
 
@@ -26,16 +26,16 @@
 
 ## create CSS3 powered animations
 
-[Bounce.js](http://bouncejs.com/)
-[three.js](http://threejs.org/)
+* [Bounce.js](http://bouncejs.com/)
+* [three.js](http://threejs.org/)
 
 ## web design
 
-[bootstrap](http://getbootstrap.com/)
-[progress.js](http://usablica.github.io/progress.js/)
-[Switchery](http://abpetkov.github.io/switchery/)
-[Echo.js](http://toddmotto.com/echo-js-simple-javascript-image-lazy-loading/)
+* [bootstrap](http://getbootstrap.com/)
+* [progress.js](http://usablica.github.io/progress.js/)
+* [Switchery](http://abpetkov.github.io/switchery/)
+* [Echo.js](http://toddmotto.com/echo-js-simple-javascript-image-lazy-loading/)
 
 ## presentation
 
-[impress.js](http://bartaz.github.io/impress.js/#/bored)
+* [impress.js](http://bartaz.github.io/impress.js/#/bored)
