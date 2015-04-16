@@ -24,6 +24,7 @@
 
 ## web design
 
-[bootstrap]()
+[bootstrap](http://getbootstrap.com/)
 [progress.js](http://usablica.github.io/progress.js/)
 [Switchery](http://abpetkov.github.io/switchery/)
+[Echo.js](http://toddmotto.com/echo-js-simple-javascript-image-lazy-loading/)
