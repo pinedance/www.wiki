@@ -1,10 +1,10 @@
-# ◇ DOM control
+# DOM control
 
 * [jQuery](https://jquery.com/)
 * [JQuery-File-Upload](https://blueimp.github.io/jQuery-File-Upload/)
 * [Chosen](http://harvesthq.github.io/chosen/)
 
-# ◇ Extend
+# Extend
 
 * [Lazy.js](http://danieltao.com/lazy.js/)
 * [Underscore.js](http://underscorejs.org/)
@@ -14,7 +14,7 @@
 
 * [Underscore.string](http://epeli.github.io/underscore.string/#home)
 
-# ◇ visualization
+# visualization
 
 ## Chart and Plot
 
