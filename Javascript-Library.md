@@ -1,6 +1,8 @@
 # DOM control
 
 * [jQuery](https://jquery.com/)
+* [mootools.js](http://mootools.net/)
+
 * [JQuery-File-Upload](https://blueimp.github.io/jQuery-File-Upload/)
 * [Chosen](http://harvesthq.github.io/chosen/)
 
@@ -39,3 +41,16 @@
 ## presentation
 
 * [impress.js](http://bartaz.github.io/impress.js/#/bored)
+
+# JavaScript framework
+
+* [AngularJS]()
+* [Backbone.js]()
+* [Ext JS](http://www.sencha.com/products/extjs/)
+* [YUI.js](http://yuilibrary.com/)
+
+# Etc
+
+## Ajax-powered web pages
+
+* [spray.js](https://github.com/adobe/Spry)
