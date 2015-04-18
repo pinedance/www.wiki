@@ -31,6 +31,12 @@
 * [Bounce.js](http://bouncejs.com/)
 * [three.js](http://threejs.org/)
 
+## presentation
+
+* [impress.js](http://bartaz.github.io/impress.js/#/bored)
+
+# make SPA
+
 ## web design
 
 * [bootstrap](http://getbootstrap.com/)
@@ -38,19 +44,24 @@
 * [Switchery](http://abpetkov.github.io/switchery/)
 * [Echo.js](http://toddmotto.com/echo-js-simple-javascript-image-lazy-loading/)
 
-## presentation
-
-* [impress.js](http://bartaz.github.io/impress.js/#/bored)
-
-# JavaScript framework
+## JavaScript framework
 
 * [AngularJS]()
 * [Backbone.js]()
 * [Ext JS](http://www.sencha.com/products/extjs/)
 * [YUI.js](http://yuilibrary.com/)
+* [Vue.js](http://vuejs.org/)
 
 # Etc
 
 ## Ajax-powered web pages
 
 * [spray.js](https://github.com/adobe/Spry)
+
+## markup language cntrol
+
+* [Showdown.js](http://softwaremaniacs.org/playground/showdown-highlight/)
+* [Pagedown.js](https://code.google.com/p/pagedown/)
+* [markdown.js](https://github.com/evilstreak/markdown-js)
+* [flatdoc.js](http://ricostacruz.com/flatdoc/)
+* [strapdown.js](http://strapdownjs.com/)
