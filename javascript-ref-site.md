@@ -1,1 +1,0 @@
-[Dive Into JavaScript](http://www.diveintojavascript.com/)
