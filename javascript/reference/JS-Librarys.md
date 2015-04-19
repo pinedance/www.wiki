@@ -8,8 +8,8 @@
 
 # Extend
 
-* [Lazy.js](http://danieltao.com/lazy.js/)
 * [Underscore.js](http://underscorejs.org/)
+* [Lazy.js](http://danieltao.com/lazy.js/)
 * [fn.js](http://eliperelman.com/fn.js/)
 
 ## String extend
