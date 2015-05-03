@@ -1,4 +1,4 @@
-
+# Write custom module for AngularJS
 
 [ref](http://stackoverflow.com/questions/19109291/write-custom-module-for-angularjs#answer-19109845)
 
@@ -22,7 +22,8 @@ angular.module('myModuleName', ['dependency1', 'dependency2'])
 ;// and so on
 ```
 
-```// add a new component to your module 
+```
+// add a new component to your module 
 angular.module('myModuleName').controller('controllerName', function() {
     /* more stuff here */
 });
