@@ -22,6 +22,12 @@
 
 * [Angular Modules](http://ngmodules.org/)
 
-## markdown
+## mocking
+
+* [[make custom module and inject]]
+
+## ngModule
+
+### markdown
 
 * [[ng-markdown]]
