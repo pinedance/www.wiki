@@ -38,7 +38,7 @@
 
 ## Storage
 
-* [[filebase]]
+* [[firebase]]
 
 * [[remoteStorage]]
 
