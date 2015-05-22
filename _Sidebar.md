@@ -18,6 +18,10 @@
 
 * [[Read-and-write-file-with-angular-js]]
 
+### Library
+
+* [[text editor]]
+
 ## AngularJS
 
 ### References
